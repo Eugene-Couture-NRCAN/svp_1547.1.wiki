@@ -20,7 +20,7 @@ This Python module implements a comprehensive framework for testing **Distribute
 ### `EutParameters`
 Represents the **Equipment Under Test (EUT)** parameters.
 
-### Attributes:
+* **Attributes**:
 - `v_nom`, `s_rated`, `v_high`, `v_low`: Voltage and power ratings
 - `f_nom`, `f_max`, `f_min`: Frequency limits
 - `phases`: Number of phases
@@ -33,11 +33,11 @@ Represents the **Equipment Under Test (EUT)** parameters.
 ### `UtilParameters`
 Utility class for managing test script metadata.
 
-### Attributes:
+* **Attributes**:
 - `step_label`, `pwr`, `curve`, `filename`
 - `script_complete_name`: Full name of the script
 
-### Methods:
+* **Methods**:
 - `reset_curve`, `reset_pwr`, `reset_filename`
 - `set_step_label`, `get_step_label`
 - `get_script_name`, `get_params`
@@ -47,7 +47,7 @@ Utility class for managing test script metadata.
 ### `DataLogging`
 Handles data acquisition and logging during tests.
 
-### Key Features:
+* **Key Features**:
 - Measurement mapping (`type_meas`)
 - Time response logging (`tr_value`)
 - Result summary generation
@@ -58,7 +58,7 @@ Handles data acquisition and logging during tests.
 ### `CriteriaValidation`
 Validates test criteria based on IEEE 1547 specifications.
 
-### Features:
+* **Features**:
 - Target value definition
 - Min/max value calculation
 - Transient and steady-state evaluation
@@ -69,7 +69,7 @@ Validates test criteria based on IEEE 1547 specifications.
 ### `ImbalanceComponent`
 Manages voltage imbalance test configurations.
 
-### Features:
+* **Features**:
 - Fixed or calculated magnitude/angle settings
 - Grid simulator configuration
 - Supports RMS, individual phase, and positive sequence voltage responses
@@ -79,7 +79,7 @@ Manages voltage imbalance test configurations.
 ### `HilModel`
 Represents a **Hardware-in-the-Loop (HIL)** simulation model.
 
-### Features:
+* **Features**:
 - Nominal voltage/frequency setup
 - Input scaling and offset configuration
 - MATLAB variable injection
@@ -96,7 +96,7 @@ Each class below inherits from `EutParameters` and `UtilParameters`.
 ### `VoltVar`
 Implements **Volt-Var** functionality.
 
-### Features:
+* **Features**:
 - Curve setup from IEEE 1547 Tables 25–27
 - Voltage step dictionary generation
 - Reactive power response validation
@@ -106,7 +106,7 @@ Implements **Volt-Var** functionality.
 ### `VoltWatt`
 Implements **Volt-Watt** functionality.
 
-### Features:
+* **Features**:
 - Curve setup from Tables 31–33
 - Voltage step generation
 - Power clamping and rounding
@@ -116,7 +116,7 @@ Implements **Volt-Watt** functionality.
 ### `ConstantPowerFactor`
 Implements **Constant Power Factor** test.
 
-### Features:
+* **Features**:
 - Power factor-based reactive power calculation
 - Curve interpolation
 
@@ -125,7 +125,7 @@ Implements **Constant Power Factor** test.
 ### `ConstantReactivePower`
 Implements **Constant Reactive Power** test.
 
-### Features:
+* **Features**:
 - Fixed reactive power response
 - Voltage-based step generation
 
@@ -134,7 +134,7 @@ Implements **Constant Reactive Power** test.
 ### `FrequencyWatt`
 Implements **Frequency-Watt** functionality.
 
-### Features:
+* **Features**:
 - Curve setup from Tables 34–37
 - Frequency step generation for above/below nominal
 - Power response modeling
@@ -144,7 +144,7 @@ Implements **Frequency-Watt** functionality.
 ### `Interoperability`
 Implements **Interoperability** tests.
 
-### Features:
+* **Features**:
 - Settings and monitoring test configuration
 - Result summary generation
 
@@ -153,7 +153,7 @@ Implements **Interoperability** tests.
 ### `WattVar`
 Implements **Watt-Var** functionality.
 
-### Features:
+* **Features**:
 - Curve setup from Tables 28–30
 - Power step generation
 - Reactive power response modeling
@@ -163,15 +163,15 @@ Implements **Watt-Var** functionality.
 ### `LimitActivePower`
 Implements **Limit Active Power** functionality.
 
-### Features:
+* **Features**:
 - Voltage and frequency-based reactive power limitation
 
 ---
 
-### `UnintentionalIslanding`
+### `Unintentional Islanding`
 Implements **Unintentional Islanding** test.
 
-### Features:
+* **Features**:
 - Active power response to voltage changes
 - Islanding detection and validation
 
@@ -180,7 +180,7 @@ Implements **Unintentional Islanding** test.
 ### `Prioritization`
 Implements **Prioritization** of DER functions.
 
-### Features:
+* **Features**:
 - Combines multiple functions (VV, CPF, CRP, WV)
 - Step generation with voltage, frequency, and power combinations
 
@@ -195,7 +195,7 @@ These classes extend `HilModel`, `EutParameters`, and `DataLogging`.
 ### `VoltageRideThrough`
 Implements **Voltage Ride-Through (VRT)** tests.
 
-### Features:
+* **Features**:
 - LVRT and HVRT sequences
 - Test condition setup
 - Waveform header configuration
@@ -205,7 +205,7 @@ Implements **Voltage Ride-Through (VRT)** tests.
 ### `FrequencyRideThrough`
 Implements **Frequency Ride-Through (FRT)** tests.
 
-### Features:
+* **Features**:
 - LFRT and HFRT sequences
 - ROCOF (Rate of Change of Frequency) modeling
 - Waveform and RMS header generation
@@ -215,7 +215,7 @@ Implements **Frequency Ride-Through (FRT)** tests.
 ### `PhaseChangeRideThrough`
 Implements **Phase Change Ride-Through (PCRT)** tests.
 
-### Features:
+* **Features**:
 - Phase angle manipulation
 - Sequence generation
 - Data logging configuration
