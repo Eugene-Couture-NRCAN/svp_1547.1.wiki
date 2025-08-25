@@ -222,14 +222,6 @@ Implements **Phase Change Ride-Through (PCRT)** tests.
 
 ---
 
-## 🧩 Utilities
-
-- **`extend_list_end`**: Pads lists to a specified length
-- **`get_test_sequence`**: Generates test sequences for VRT, FRT, PCRT
-- **`get_wfm_file_header`**, **`get_rms_file_header`**: Returns headers for waveform and RMS files
-
----
-
 ## 🧾 Compliance Tables
 
 The script references multiple IEEE 1547 tables for default settings:
