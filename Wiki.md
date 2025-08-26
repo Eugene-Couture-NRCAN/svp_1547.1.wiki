@@ -4,6 +4,10 @@
 
 This Python module implements a comprehensive framework for testing **Distributed Energy Resources (DERs)** in compliance with the **IEEE 1547.1-2020** standard. It provides classes and utilities for configuring test parameters, executing test sequences, logging data, and validating criteria across various DER functionalities such as **Volt-Var**, **Volt-Watt**, **Frequency-Watt**, **Constant Power Factor**, and more.
 
+here a diagram that show the whole Class structure:
+
+![old_p1547_description-P1547 drawio](https://github.com/user-attachments/assets/8f321004-4a9c-475f-b8cb-5de4b7f402ff)
+
 ---
 
 ## 📦 Module Metadata
@@ -241,3 +245,11 @@ This script is a robust and modular implementation of IEEE 1547.1-2020 testing p
 - Real-time data acquisition
 - Criteria validation
 - HIL integration
+
+## Example of the Script workflow:
+
+Here is a diagram that shows the workflow of using this library for the Prioritization function:
+
+![old_p1547_description-PRI example drawio](https://github.com/user-attachments/assets/0a29d447-cf92-46b1-9734-01122d7eb139)
+
+ 
